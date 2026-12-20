@@ -1,9 +1,6 @@
 name: Deploy
 
-on: [push]
-  # push:
-  #   branches:
-  #     - deploy
+on: workflow_dispatch
 
 jobs:
   docker:
