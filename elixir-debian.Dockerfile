@@ -1,10 +1,10 @@
 FROM buildpack-deps:trixie
 
-ENV OTP_VERSION="28.0.2" \
+ENV OTP_VERSION="29.2" \
     MIX_ENV="PROD" \
     RUNTIME_DEPS="libodbc2 libsctp1 libwxgtk3.2 libwxgtk-webview3.2-dev libssl3" \
     BUILD_DEPS="unixodbc-dev libsctp-dev libssl-dev" \
-    OTP_DOWNLOAD_SHA256="ae202078906c10d1c107ba8d580e22062432fc602fb1483a2972d886bd426f5e"
+    OTP_DOWNLOAD_SHA256="a35d4d48e57bf75fa58adb0201cef6a19a3818b57d32d7857f50688b64366565"
 
 LABEL org.opencontainers.image.version=$OTP_VERSION
 
@@ -48,8 +48,8 @@ RUN set -xe \
   && install -v ./rebar /usr/local/bin/ \
   && rm -rf /usr/src/rebar-src
 
-ENV REBAR3_VERSION="3.25.0" \
-    REBAR3_DOWNLOAD_SHA256="7d3f42dc0e126e18fb73e4366129f11dd37bad14d404f461e0a3129ce8903440"
+ENV REBAR3_VERSION="3.28.1" \
+    REBAR3_DOWNLOAD_SHA256="6f2200d770da84ddd9fee1509d5a0530179e69d286e2ac2b5fa21fbf88ec6ba7"
 
 RUN set -xe \
   && REBAR3_DOWNLOAD_URL="https://github.com/erlang/rebar3/archive/${REBAR3_VERSION}.tar.gz" \
@@ -63,8 +63,8 @@ RUN set -xe \
   && install -v ./rebar3 /usr/local/bin/ \
   && rm -rf /usr/src/rebar3-src
 
-ENV ELIXIR_VERSION="v1.18.4" \
-    ELIXIR_DOWNLOAD_SHA256="8e136c0a92160cdad8daa74560e0e9c6810486bd232fbce1709d40fcc426b5e0" \
+ENV ELIXIR_VERSION="v1.20.5" \
+    ELIXIR_DOWNLOAD_SHA256="3d99f2e129418800817e0e5a3ce4812c34537a32d50e37578189e90c79de7062" \
     LANG="C.UTF-8"
 
 RUN set -xe \

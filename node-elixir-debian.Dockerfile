@@ -1,4 +1,4 @@
-FROM mikaak/elixir:1.18-otp-28-debian
+FROM mikaak/elixir:1.20-otp-29-debian
 
 WORKDIR /home
 
