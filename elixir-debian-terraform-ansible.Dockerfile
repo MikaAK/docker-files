@@ -1,4 +1,4 @@
-FROM mikaak/elixir-node:1.18-otp-28-debian
+FROM mikaak/elixir-node:1.20-otp-29-debian
 
 ENV OTP_VERSION="25.0" \
     REBAR_VERSION="2.6.4" \
